@@ -1,0 +1,163 @@
+# Spec-Kit Plus SPEC File for Physical AI & Humanoid Robotics Textbook
+# Generated for Hackathon Q4 - November 30, 2025
+
+title: "Physical AI & Humanoid Robotics Textbook"
+tagline: "Bridging the gap between the digital brain and the physical body"
+description: "A comprehensive textbook covering Physical AI, Humanoid Robotics, ROS2, Gazebo, NVIDIA Isaac, and Vision-Language-Action models"
+
+# Project Structure
+structure:
+  docs: true
+  src: true
+  static: true
+  rag-backend: true
+  auth: true
+  personalizer: true
+
+# Textbook Modules
+modules:
+  - name: "intro"
+    title: "Introduction to Physical AI & Humanoid Robotics"
+    description: "Overview of the field and course objectives"
+    files:
+      - "index.md"
+
+  - name: "module-1-ros2"
+    title: "Module 1: The Robotic Nervous System (ROS 2)"
+    description: "ROS 2 fundamentals for robotic communication"
+    files:
+      - "overview.md"
+      - "nodes-topics-services.md"
+      - "urdf-basics.md"
+      - "ros2-python-agents.md"
+
+  - name: "module-2-gazebo"
+    title: "Module 2: The Digital Twin (Gazebo & Unity)"
+    description: "Simulation environments for robotics"
+    files:
+      - "overview.md"
+      - "physics-simulation.md"
+      - "sensor-simulation.md"
+
+  - name: "module-3-isaac"
+    title: "Module 3: The AI-Robot Brain (NVIDIA Isaac™)"
+    description: "AI-powered robotics with NVIDIA Isaac"
+    files:
+      - "overview.md"
+      - "perception.md"
+      - "navigation.md"
+      - "reinforcement-learning.md"
+
+  - name: "module-4-vla"
+    title: "Module 4: Vision-Language-Action (VLA)"
+    description: "Advanced VLA models for robotics"
+    files:
+      - "overview.md"
+      - "whisper-voice.md"
+      - "llm-planning.md"
+      - "action-control.md"
+
+  - name: "capstone"
+    title: "Capstone Project: Autonomous Humanoid"
+    description: "Final project integrating all modules"
+    files:
+      - "autonomous-humanoid.md"
+
+  - name: "weekly-breakdown"
+    title: "Weekly Learning Breakdown"
+    description: "Course schedule and milestones"
+    files:
+      - "weeks.md"
+
+  - name: "hardware"
+    title: "Hardware Requirements"
+    description: "Required hardware for the course"
+    files:
+      - "hardware-requirements.md"
+
+  - name: "summary"
+    title: "Course Summary"
+    description: "Key takeaways and next steps"
+    files:
+      - "index.md"
+
+  - name: "references"
+    title: "References & Resources"
+    description: "Additional reading and resources"
+    files:
+      - "references.md"
+
+# Claude Code Agents (Sub-Agents)
+agents:
+  - name: "content_writer_agent"
+    description: "Generates textbook content with examples"
+    skills:
+      - "markdown_writing"
+      - "code_examples"
+      - "educational_content"
+
+  - name: "code_generator_agent"
+    description: "Creates ROS2, Python, and robotics code"
+    skills:
+      - "python_coding"
+      - "ros2_development"
+      - "api_creation"
+
+  - name: "rag_builder_agent"
+    description: "Builds RAG system with Qdrant and embeddings"
+    skills:
+      - "vector_databases"
+      - "embeddings"
+      - "fastapi_development"
+
+  - name: "auth_integrator_agent"
+    description: "Implements Better Auth system"
+    skills:
+      - "authentication"
+      - "user_management"
+      - "security"
+
+  - name: "personalizer_agent"
+    description: "Creates personalization and Urdu translation"
+    skills:
+      - "localization"
+      - "content_adaptation"
+      - "user_profiles"
+
+# Backend Configuration
+backend:
+  framework: "fastapi"
+  database: "neon_postgres"
+  vector_db: "qdrant_cloud"
+  auth: "better_auth"
+
+# Frontend Configuration
+frontend:
+  framework: "docusaurus"
+  theme: "classic"
+  chatbot: "rag_widget"
+  personalization: true
+  urdu_support: true
+
+# Deployment
+deployment:
+  platform: "github_pages"
+  backend_host: "vercel"  # or railway, render
+  domain: "your-github-username.github.io/hackathon-book"
+
+# Scoring Features (for Hackathon)
+bonus_features:
+  - "rag_chatbot"
+  - "sub_agents"
+  - "auth_system"
+  - "personalization"
+  - "urdu_translation"
+  - "spec_kit_plus"
+
+# Generation Settings
+generation:
+  content_style: "educational"
+  code_language: "python"
+  examples: "practical"
+  difficulty: "intermediate"
+  target_audience: "engineering_students"
